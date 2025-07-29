@@ -33,7 +33,7 @@ print("\nAI chatbot with memory")
 print("Type 'exit' to stop the conversation.\n")
 
 while True:
-    user_input = input("Your prompt: ")
+    user_input = input("\n\nYour prompt: ")
     if user_input.lower() == 'exit':
         print("\nGoodbye!")
         break
